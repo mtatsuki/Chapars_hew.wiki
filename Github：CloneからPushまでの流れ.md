@@ -1,4 +1,4 @@
-参考URL（https://employment.en-japan.com/engineerhub/entry/2017/01/31/110000）
+参考URL（ https://employment.en-japan.com/engineerhub/entry/2017/01/31/110000 ）
 
 ## ファイルをクローンする<br>
 $ git clone URL                   ---URLにコピーしたURL
