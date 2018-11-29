@@ -24,7 +24,8 @@ $ git commit -m "コメント"        ---コメントにコミット内容記述
 $ git commit --amend -m "コメント"<br>
 
 ## コミット履歴確認<br>
-$ git log --oneline<br>
+$ git log --oneline---終わるとき「q」をうつ<br>
+$ git --no-pager log --oneline -n 10---最後から10件分のコミットを表示<br>
 
 ## プッシュしてGitに上げる<br>
 $ git push origin ブランチ名      ---ブランチ名に自分のブランチ名を記述<br>
