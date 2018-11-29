@@ -34,6 +34,9 @@ Githubの自分のアカウントからリポジトリページに飛びCompare 
 
 コメントを書きCreate pull requestをクリックすれば完了<br>
 
+##最新のものをプルする<br>
+$ git pull origin master
+
 # ＊---よくあるエラー---＊
 
 1. fatal: Authentication failed for 'https://github.com/hoge-user/repository-name.git/'<br>
