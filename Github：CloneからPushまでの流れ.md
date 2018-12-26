@@ -18,6 +18,7 @@ $ git checkout feature/hogehoge   ---feature/hogehogeに移動したいブラン
 
 ## 編集してコミット<br>
 $ git add filename                ---filenameに編集したファイル名<br>
+// $git add -A                   ---新規、変更、消去したファイルすべてを選択<br>
 $ git commit -m "コメント"        ---コメントにコミット内容記述
 
 ## 直前のコミット内容変更<br>
